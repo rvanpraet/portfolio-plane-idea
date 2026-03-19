@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/reinaldvanpraet/Documents/CODING/webdev/templates/three-vanilla-starter/.claude/skills)",
+      "Bash(cp -r /tmp/threejs-skills-temp/skills/* /Users/reinaldvanpraet/Documents/CODING/webdev/templates/three-vanilla-starter/.claude/skills/)",
+      "Bash(bun init:*)",
+      "Bash(bun add:*)",
+      "Bash(bun x:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
